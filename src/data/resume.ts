@@ -146,6 +146,14 @@ export const projects: Project[] = [
     link: 'https://novus.ai',
   },
   {
+    title: 'FicShelf',
+    company: 'Personal project',
+    description:
+      'Built and deployed a privacy-focused tool that turns public AO3 works or uploaded HTML into chapter-friendly EPUBs for e-readers, with a table of contents and images when available.',
+    tags: ['EPUB', 'AO3', 'File processing', 'Privacy'],
+    link: 'https://jlj-ficshelf.netlify.app/',
+  },
+  {
     title: 'Leo & Signals',
     company: 'Pendo',
     description:
