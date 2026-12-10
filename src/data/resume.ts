@@ -31,8 +31,8 @@ export const experience: Employer[] = [
         title: 'Senior Software Engineer',
         dates: '2024 – Present',
         description:
-          "Led development of an AI-powered analytics insights feature with automated Slack reporting, plus a complete redesign of the Pendo home page. Implemented WCAG 2.1 AA accessibility improvements across the Analytics suite to meet a major enterprise customer commitment, and shipped a highly requested screenshot capture feature for the tagging workflow. Built the chat interface for Leo, Pendo's AI agent chatbot for analytics. Established as the team's subject matter expert for Pendo's core Tagging product, and co-chair of Pendo's Femmegineers ERG.",
-        tags: ['Vue.js', 'Typescript', 'Go', 'Node.js', 'Express.js'],
+          "Building AI-powered analytics dashboards for Pendo Novus, an AI-native product management agent, with React, TypeScript, and PostgreSQL. On Pendo Classic, I led the development of analytics insights and Slack reporting, redesigned the Pendo home page, delivered WCAG 2.1 AA accessibility improvements across the Analytics suite, and shipped a highly requested screenshot capture feature for the tagging workflow. I also built the chat interface for Leo, Pendo's AI agent for analytics, and serve as a subject matter expert for Pendo's core Tagging product.",
+        tags: ['React', 'Vue.js', 'Typescript', 'PostgreSQL', 'Go', 'Node.js', 'Express.js'],
       },
       {
         title: 'Software Engineer',
@@ -137,6 +137,14 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    title: 'Pendo Novus',
+    company: 'Pendo',
+    description:
+      'Engineer for the AI-powered analytics dashboards in Pendo Novus, an AI-native product management agent. Building intuitive dashboard experiences that help teams turn product data into clear, actionable insights.',
+    tags: ['React', 'Typescript', 'PostgreSQL', 'AI', 'Analytics'],
+    link: 'https://novus.ai',
+  },
   {
     title: 'Leo & Signals',
     company: 'Pendo',
