@@ -27,6 +27,14 @@ export default function Hero() {
             View experience
           </a>
           <EmailLink className="text-muted underline decoration-line underline-offset-4 transition-colors hover:text-accent" />
+          <a
+            href={profile.github}
+            target="_blank"
+            rel="noreferrer"
+            className="text-muted underline decoration-line underline-offset-4 transition-colors hover:text-accent"
+          >
+            GitHub
+          </a>
         </div>
       </div>
       <img
